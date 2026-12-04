@@ -1,0 +1,5 @@
+=== uname ===
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+=== duk smoke ===
+smoke: 3 ll u nl p2 a8 x64 qnx gcc
+smoke-rc=0

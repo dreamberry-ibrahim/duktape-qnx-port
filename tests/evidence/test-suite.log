@@ -1,0 +1,62 @@
+Duktape on QNX - test suite
+duk binary: ./duk
+engine: ll u nl p2 a8 x64 qnx gcc
+=== ./tests/js/test-core.js ===
+ok - operator precedence
+ok - Math.floor
+ok - Math.pow
+ok - parseInt
+ok - Number toString radix
+ok - float add (exact binary fractions)
+ok - string length
+ok - split/join
+ok - trim
+ok - toLowerCase
+ok - charAt
+ok - indexOf
+ok - array sort
+ok - filter
+ok - map
+ok - reduce
+ok - JSON.parse string
+ok - JSON.parse nested array
+ok - JSON.stringify
+ok - closure counter
+ok - recursion fib(15)
+ok - prototype method
+ok - try/catch Error
+ok - TypeError on null property access
+ok - regexp replace capture
+ok - regexp test true
+ok - regexp test false
+SUMMARY pass=27 fail=0
+=== ./tests/js/test-date.js ===
+ok - Date getTime roundtrip
+ok - getUTCFullYear
+ok - getUTCMonth
+ok - getUTCDate
+ok - getUTCHours
+ok - toISOString
+ok - Date.parse ISO
+ok - Date.UTC
+ok - date + 1 day
+ok - Date.now is number
+ok - Date.now positive
+SUMMARY pass=11 fail=0
+=== ./tests/js/test-host.js ===
+ok - print() from print-alert extra
+ok - alert() from print-alert extra
+ok - console object from console extra
+ok - console.log exists
+ok - Duktape global exists
+ok - Duktape.env is a string
+info - Duktape.env = ll u nl p2 a8 x64 qnx gcc
+ok - Duktape.env reports qnx
+ok - Uint8Array length
+ok - Uint8Array element
+ok - Float64Array sum
+ok - Duktape.Logger from logging extra
+SUMMARY pass=11 fail=0
+==================================
+TOTAL pass=49 fail=0 files_failed=0
+SUITE-RC=0

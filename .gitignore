@@ -1,0 +1,7 @@
+# Upstream Duktape sources are fetched at build time (see scripts/fetch-upstream.sh).
+# This repository is a porting layer, not a copy of upstream.
+/upstream/
+# Build outputs
+/build/
+*.o
+*.a

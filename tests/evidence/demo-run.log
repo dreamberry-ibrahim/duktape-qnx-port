@@ -1,0 +1,35 @@
+dukqnx-demo: Duktape 2.7.0 (DUK_VERSION 20700) on QNX (rules: rules.js, ticks: 30)
+tick  tempC    press    jitter_us  action reason
+0     58.0     101.0    1249       OK     all readings nominal
+1     62.7     100.0    787        OK     all readings nominal
+2     67.0     99.0     1053       OK     all readings nominal
+3     70.5     98.0     1253       WARN   temperature high, start cooling
+4     72.9     97.0     1004       WARN   temperature high, start cooling
+5     74.0     96.0     960        WARN   temperature high, start cooling
+6     73.6     95.0     821        WARN   temperature high, start cooling
+7     71.8     94.0     936        WARN   temperature high, start cooling
+8     68.8     93.0     1095       OK     all readings nominal
+9     64.8     101.0    981        OK     all readings nominal
+10    60.3     100.0    784        OK     all readings nominal
+11    55.5     99.0     1512       OK     all readings nominal
+12    50.9     98.0     993        OK     all readings nominal
+13    47.0     88.0     1208       WARN   pressure low, inspect seals
+14    44.1     96.0     1074       OK     all readings nominal
+15    42.4     95.0     807        OK     all readings nominal
+16    42.1     94.0     1031       OK     all readings nominal
+17    43.2     93.0     1063       OK     all readings nominal
+18    45.6     101.0    1125       OK     all readings nominal
+19    49.2     100.0    1563       OK     all readings nominal
+20    88.5     99.0     1044       ALARM  overtemperature shutdown
+21    58.3     98.0     896        OK     all readings nominal
+22    63.0     97.0     875        OK     all readings nominal
+23    67.3     96.0     1130       OK     all readings nominal
+24    70.7     95.0     967        WARN   temperature high, start cooling
+25    73.0     94.0     789        WARN   temperature high, start cooling
+26    74.0     93.0     938        WARN   temperature high, start cooling
+27    73.5     101.0    860        WARN   temperature high, start cooling
+28    71.7     100.0    1158       WARN   temperature high, start cooling
+29    68.6     99.0     850        OK     all readings nominal
+SUMMARY ticks=30 period_ms=100 jitter_avg_us=1026 jitter_max_us=1563
+dukqnx-demo: done
+DEMO-RC=0
